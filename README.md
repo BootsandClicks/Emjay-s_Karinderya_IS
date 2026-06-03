@@ -1,1 +1,0 @@
-# digital_viewing_system
